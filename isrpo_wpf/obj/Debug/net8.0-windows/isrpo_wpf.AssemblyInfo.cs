@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("isrpo_wpf")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+22aac44b1289f2acf3ce65b307e0d9606a638006")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+060cebab89f7477c0eb6a1f9209a591c9f3b433d")]
 [assembly: System.Reflection.AssemblyProductAttribute("isrpo_wpf")]
 [assembly: System.Reflection.AssemblyTitleAttribute("isrpo_wpf")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

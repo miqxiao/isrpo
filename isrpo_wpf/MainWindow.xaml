@@ -5,8 +5,37 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:isrpo_wpf"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="Главное окно" Height="450" Width="800">
     <Grid>
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Width="300">
+            <TextBox 
+                x:Name="inputTextBox"
+                Height="30"
+                Margin="0,0,0,20"
+                FontSize="14"
+                VerticalContentAlignment="Center"
+                Text="Введите текст здесь"/>
 
+            <Button 
+                x:Name="actionButton"
+                Content="Нажми меня!"
+                Height="40"
+                FontSize="14"
+                FontWeight="Bold"
+                Background="#007ACC"
+                Foreground="White"
+                BorderThickness="0"
+                Padding="20,5"/>
+
+            <TextBox 
+                x:Name="resultTextBox"
+                Height="30"
+                Margin="0,20,0,0"
+                FontSize="14"
+                VerticalContentAlignment="Center"
+                IsReadOnly="True"
+                Text="Результат появится здесь"
+                Background="#F0F0F0"/>
+        </StackPanel>
     </Grid>
 </Window>
