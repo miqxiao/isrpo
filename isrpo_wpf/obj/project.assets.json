@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\milya\\source\\repos\\isrpo_wpf\\isrpo_wpf.csproj",
+      "projectUniqueName": "C:\\Users\\milya\\OneDrive\\Рабочий стол\\isrpo\\isrpo_wpf\\isrpo_wpf.csproj",
       "projectName": "isrpo_wpf",
-      "projectPath": "C:\\Users\\milya\\source\\repos\\isrpo_wpf\\isrpo_wpf.csproj",
+      "projectPath": "C:\\Users\\milya\\OneDrive\\Рабочий стол\\isrpo\\isrpo_wpf\\isrpo_wpf.csproj",
       "packagesPath": "C:\\Users\\milya\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\milya\\source\\repos\\isrpo_wpf\\obj\\",
+      "outputPath": "C:\\Users\\milya\\OneDrive\\Рабочий стол\\isrpo\\isrpo_wpf\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

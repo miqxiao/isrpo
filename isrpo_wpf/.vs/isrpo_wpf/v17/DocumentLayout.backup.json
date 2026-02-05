@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\milya\\source\\repos\\isrpo_wpf\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{DC9D69B1-EA37-4103-9AF0-7550FCFE3F4F}|isrpo_wpf.csproj|c:\\users\\milya\\source\\repos\\isrpo_wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DC9D69B1-EA37-4103-9AF0-7550FCFE3F4F}|isrpo_wpf.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{DC9D69B1-EA37-4103-9AF0-7550FCFE3F4F}|isrpo_wpf.csproj|c:\\users\\milya\\source\\repos\\isrpo_wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DC9D69B1-EA37-4103-9AF0-7550FCFE3F4F}|isrpo_wpf.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -27,6 +31,18 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\milya\\source\\repos\\isrpo_wpf\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\milya\\source\\repos\\isrpo_wpf\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-05T08:45:32.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\milya\\source\\repos\\isrpo_wpf\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "MainWindow.xaml.cs",
